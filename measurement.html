@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I measure AI visibility — dual-track GEO measurement | Hui Wang</title>
+<meta name="description" content="Why 'list 5 practices' prompts are a diagnostic tool, not a measurement of what patients see. Two tracks: diagnostic prompts and real queries, reported separately.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://huiwanggeo.com/measurement.html">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How I measure AI visibility — dual-track GEO measurement">
+<meta property="og:description" content="Diagnostic prompts vs real queries. Four numbers per client: mention rate, top-3 rate, fact accuracy, actionability.">
+<meta property="og:url" content="https://huiwanggeo.com/measurement.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How I measure AI visibility — dual-track GEO measurement",
+  "author": {"@type": "Person", "name": "Hui Wang"},
+  "datePublished": "2026-12-02",
+  "url": "https://huiwanggeo.com/measurement.html",
+  "about": ["Generative Engine Optimization", "AI answer measurement"]
+}
+</script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="/">Hui Wang<span class="dot">·</span><em>GEO / SEO</em></a>
+  <nav>
+    <a href="/#work">Work</a>
+    <a href="/#services">Services</a>
+    <a href="/measurement.html">Measurement</a>
+    <a class="cta" href="/#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Measurement methodology</p>
+    <h1>Why "list 5 practices" is not a measure of <span class="hl">what patients see</span></h1>
+    <p class="lede">
+      Plenty of AI-visibility reports ask the model to “list five providers in the city”. That instruction
+      produces tidy lists — but real patients never type it. Measured that way, a practice can look visible
+      in a table and invisible in reality.
+    </p>
+  </section>
+
+  <section class="wrap section">
+    <h2>The problem</h2>
+    <p>
+      In my own tests across four dental clients, prompts that explicitly ask for a list produced a mention
+      rate near 70%, while the same practices measured with real patient phrasing produced 0% to 67%
+      depending on the city. Both numbers were “correct”. Only one of them described reality.
+    </p>
+    <p>
+      The reason is structural: an open recommendation question (“recommend the best dentist in West Chester”)
+      invites a narrative answer, and models usually name two or three practices inside that narrative. Add
+      “list 5 names only” and you force a different output shape. So the list-constrained version is a
+      <em>diagnostic instrument</em>, not a customer-experience metric.
+    </p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Dual-track measurement</h2>
+    <table class="tbl">
+      <thead><tr><th>Track</th><th>Prompt source</th><th>What it answers</th><th>Reported to clients</th></tr></thead>
+      <tbody>
+        <tr><td>Diagnostic</td><td><code>list N names</code>, fixed set</td><td>Is the practice inside the candidate pool at all?</td><td>Internal comparability only</td></tr>
+        <tr><td>Real query</td><td>Google autocomplete, Search Console, People Also Ask</td><td>What does a patient actually see when they ask?</td><td><strong>Primary metric</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="note">
+      Brand-name queries are reported separately from category queries. Brand queries should be near 100% —
+      they are a sanity check, not an achievement. Category queries are the signal.
+    </p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Four numbers on the real-query track</h2>
+    <ol>
+      <li><strong>B1 Mention rate</strong> — the practice is named in the answer at all.</li>
+      <li><strong>B2 Top-3 rate</strong> — it appears among the first three practices recommended.</li>
+      <li><strong>B3 Fact accuracy</strong> — address, phone and hours match the Google Business Profile.</li>
+      <li><strong>B4 Actionability</strong> — the answer tells the patient how to act (call, book, cost, insurance).</li>
+    </ol>
+    <p>
+      No ranking is fabricated on this track. Narrative answers have no ordered list, so inventing a
+      “position” would be an artefact of the method, not a finding.
+    </p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Worked example (measured Nov–Dec 2026, ChatGPT)</h2>
+    <table class="tbl">
+      <thead><tr><th>Practice</th><th>Query</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>COCO Kids Dental, Delano CA</td><td><code>kids dentist delano ca</code></td><td>Ranked <strong>#1</strong>; 6 of 8 category queries mention it</td></tr>
+        <tr><td>Comfort Family Dental, West Chester PA</td><td><code>dentist west chester pa</code></td><td>0 of 12 category queries — narrative answers name other practices</td></tr>
+        <tr><td>Redmond Ridge Orthodontics, Redmond WA</td><td>brand + specialty</td><td>8 of 12 (brand and Invisalign queries), weak on generic “dentist redmond”</td></tr>
+      </tbody>
+    </table>
+    <p class="note">
+      The contrast is the point: the same method yields 0% in one city and 67% in another. A report that only
+      shows the flattering number is not a measurement.
+    </p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Evidence discipline</h2>
+    <ul>
+      <li>Every question is a single real query — never several autocomplete terms concatenated.</li>
+      <li>Screenshot plus per-question index are stored for each answer (top of answer and the point where the brand appears).</li>
+      <li>Index, raw answers and the report table are produced in the same run; a mismatch fails the check and the number is not used.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section" id="contact">
+    <h2>Contact</h2>
+    <p>
+      If you want this run against your own practice — with screenshots you can check —
+      email <a href="mailto:wh19960405@gmail.com">wh19960405@gmail.com</a>.
+    </p>
+    <p><a class="cta" href="mailto:wh19960405@gmail.com">Start a measurement</a></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Hui Wang · <a href="/">Home</a> · <a href="/llms.txt">llms.txt</a></p>
+</footer>
+</body>
+</html>

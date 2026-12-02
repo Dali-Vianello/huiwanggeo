@@ -1,0 +1,41 @@
+# Hui Wang — GEO & SEO for Multi-Location Healthcare
+
+> Independent consultant. 8 years in overseas SEO.
+> Runs a multi-location SEO/GEO program across 40+ dental practices in the US and Canada (12 active sites).
+
+## What I do
+
+- **GEO (Generative Engine Optimization)** — getting practices cited in ChatGPT and Gemini answers, not just ranked in Google.
+- **Measurement** — two tracks reported separately: diagnostic prompts (`list N names`) for internal comparability, and real-query prompts (from Google autocomplete / Search Console) for what patients actually ask.
+- **Technical SEO for multi-location healthcare** — crawl/render fixes, schema, hreflang, entity consistency, GBP/NAP alignment.
+
+## How I measure (summary)
+
+Real-query track reports four numbers per client:
+
+1. **B1 Mention rate** — is the practice named in the answer at all
+2. **B2 Top-3 rate** — is it one of the first three practices recommended
+3. **B3 Fact accuracy** — address / phone / hours match the Google Business Profile
+4. **B4 Actionability** — does the answer tell the patient how to book
+
+Brand-name queries and category queries are reported separately: brand queries should be near 100% (sanity check); category queries are the real signal.
+
+## Proof (measured Nov–Dec 2026, ChatGPT)
+
+| Client | Query type | Result |
+|---|---|---|
+| COCO Kids Dental (Delano, CA) | category | 6 of 8 — ranked **#1** for "kids dentist delano ca" |
+| Redmond Ridge Orthodontics (Redmond, WA) | brand + specialty | 8 of 12 |
+| Comfort Family Dental (West Chester, PA) | category | 0 of 12 (baseline; fix plan in progress) |
+
+Screenshots and per-question indexes are kept for every number above.
+
+## Pages
+
+- `/` — Home
+- `/measurement.html` — Measurement methodology
+
+## Contact
+
+- Email: wh19960405@gmail.com
+- LinkedIn: https://www.linkedin.com/in/hui-wang-geo
